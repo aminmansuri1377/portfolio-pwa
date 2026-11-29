@@ -1,0 +1,12 @@
+diff --git a/components/sections/About.jsx b/components/sections/About.jsx
+--- a/components/sections/About.jsx
++++ b/components/sections/About.jsx
+@@ -45,7 +45,7 @@ export default function About() {
+         <div>
+           <Reveal delay={0.1}>
+             <div className="space-y-5 leading-relaxed text-muted">
+-              <p lang="fa" dir="rtl" className="w-fit font-medium text-lime">محمدامین منصوری</p>
++              <p className="w-fit font-medium text-lime">Mohamad Amin Mansori</p>
+               <p>{t('p1')}</p>
+               <p>{t('p2')}</p>
+               <p className="text-white/90">{t('p3')}</p>
