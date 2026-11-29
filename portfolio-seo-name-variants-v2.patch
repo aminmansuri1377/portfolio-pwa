@@ -1,0 +1,119 @@
+diff --git a/lib/site.js b/lib/site.js
+--- a/lib/site.js
++++ b/lib/site.js
+@@ -1,4 +1,18 @@
+ export const SITE = {
+   name: 'Mohamad Amin Mansori',
++  // Real-world name variants only: these identify the same person, not separate pages.
++  alternateNames: [
++    'محمدامین منصوری',
++    'محمد امین منصوری',
++    'Mohammad Amin Mansori',
++    'Mohamad Amin Mansouri',
++    'Mohammad Amin Mansouri',
++    'Muhammad Amin Mansouri',
++    'Mohammadamin Mansori',
++    'Mohammadamin Mansouri',
++    'Amin Mansori',
++    'Amin Mansouri',
++    'Amin Mansuri',
++  ],
+   shortName: 'Amin',
+   url: 'https://www.mohamadaminmansori.ir',
+diff --git a/pages/index.js b/pages/index.js
+--- a/pages/index.js
++++ b/pages/index.js
+@@ -18,5 +18,8 @@
+     '@context': 'https://schema.org',
+     '@type': 'Person',
++    '@id': `${SITE.url}/#person`,
+     name: SITE.name,
++    alternateName: SITE.alternateNames,
+     url: SITE.url,
++    mainEntityOfPage: SITE.url + '/',
+     jobTitle: 'Frontend Developer',
+diff --git a/components/Seo.jsx b/components/Seo.jsx
+--- a/components/Seo.jsx
++++ b/components/Seo.jsx
+@@ -8,10 +8,13 @@
+   const router = useRouter();
+   const pageTitle = title ? `${title} · ${SITE.name}` : t('title');
+-  const desc = description || t('description');
+-
+   let clean = path || router.asPath.split('#')[0].split('?')[0];
+   if (clean === '/en') clean = '/';
+   if (clean.startsWith('/en/')) clean = clean.slice(3);
+   if (clean.length > 1 && clean.endsWith('/')) clean = clean.slice(0, -1);
++  // Homepage only: link the Persian and Latin names in human-readable metadata.
++  const homeDescription = router.locale === 'en'
++    ? 'Mohamad Amin Mansori (محمدامین منصوری) — frontend developer. Explore React, Next.js, TypeScript projects and interactive web experiences.'
++    : 'Mohamad Amin Mansori (محمدامین منصوری) — Frontend-Entwickler. Portfolio mit React, Next.js, TypeScript und interaktiven Web-Erlebnissen.';
++  const desc = description || (clean === '/' ? homeDescription : t('description'));
+   const deUrl = SITE.url + (clean === '/' ? '/' : clean);
+   const enUrl = SITE.url + '/en' + (clean === '/' ? '' : clean);
+diff --git a/components/sections/About.jsx b/components/sections/About.jsx
+--- a/components/sections/About.jsx
++++ b/components/sections/About.jsx
+@@ -47,3 +47,4 @@
+             <div className="space-y-5 leading-relaxed text-muted">
++              <p lang="fa" dir="rtl" className="w-fit font-medium text-lime">محمدامین منصوری</p>
+               <p>{t('p1')}</p>
+               <p>{t('p2')}</p>
+diff --git a/pages/_document.js b/pages/_document.js
+--- a/pages/_document.js
++++ b/pages/_document.js
+@@ -14,6 +14,3 @@
+           <meta name="application-name" content="Amin Mansori" />
+-          <meta
+-            name="description"
+-            content="Portfolio von Mohamad Amin Mansori – Frontend-Entwickler für React, Next.js, TypeScript und Three.js. Verfügbar für Positionen in Deutschland."
+-          />
++          {/* Page-specific descriptions are managed by components/Seo.jsx. */}
+           <meta name="apple-mobile-web-app-capable" content="yes" />
+diff --git a/public/robots.txt b/public/robots.txt
+new file mode 100644
+--- /dev/null
++++ b/public/robots.txt
+@@ -0,0 +1,4 @@
++User-agent: *
++Allow: /
++
++Sitemap: https://www.mohamadaminmansori.ir/sitemap.xml
+diff --git a/public/sitemap.xml b/public/sitemap.xml
+new file mode 100644
+--- /dev/null
++++ b/public/sitemap.xml
+@@ -0,0 +1,33 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
++  <url>
++    <loc>https://www.mohamadaminmansori.ir/</loc>
++    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/" />
++    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en" />
++  </url>
++  <url>
++    <loc>https://www.mohamadaminmansori.ir/en</loc>
++    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/" />
++    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en" />
++  </url>
++  <url>
++    <loc>https://www.mohamadaminmansori.ir/lab</loc>
++    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/lab" />
++    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en/lab" />
++  </url>
++  <url>
++    <loc>https://www.mohamadaminmansori.ir/en/lab</loc>
++    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/lab" />
++    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en/lab" />
++  </url>
++  <url>
++    <loc>https://www.mohamadaminmansori.ir/cv</loc>
++    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/cv" />
++    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en/cv" />
++  </url>
++  <url>
++    <loc>https://www.mohamadaminmansori.ir/en/cv</loc>
++    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/cv" />
++    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en/cv" />
++  </url>
++</urlset>

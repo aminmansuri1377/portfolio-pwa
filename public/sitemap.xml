@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.mohamadaminmansori.ir/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en" />
+  </url>
+  <url>
+    <loc>https://www.mohamadaminmansori.ir/en</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en" />
+  </url>
+  <url>
+    <loc>https://www.mohamadaminmansori.ir/lab</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/lab" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en/lab" />
+  </url>
+  <url>
+    <loc>https://www.mohamadaminmansori.ir/en/lab</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/lab" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en/lab" />
+  </url>
+  <url>
+    <loc>https://www.mohamadaminmansori.ir/cv</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/cv" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en/cv" />
+  </url>
+  <url>
+    <loc>https://www.mohamadaminmansori.ir/en/cv</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.mohamadaminmansori.ir/cv" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mohamadaminmansori.ir/en/cv" />
+  </url>
+</urlset>

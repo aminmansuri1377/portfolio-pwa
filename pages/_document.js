@@ -12,10 +12,7 @@ export default class MyDocument extends Document {
           <link rel="manifest" href="/manifest.webmanifest" />
           <meta name="theme-color" content="#060609" />
           <meta name="application-name" content="Amin Mansori" />
-          <meta
-            name="description"
-            content="Portfolio von Mohamad Amin Mansori – Frontend-Entwickler für React, Next.js, TypeScript und Three.js. Verfügbar für Positionen in Deutschland."
-          />
+          {/* Page-specific descriptions are managed by components/Seo.jsx. */}
           <meta name="apple-mobile-web-app-capable" content="yes" />
           <meta name="mobile-web-app-capable" content="yes" />
           <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />

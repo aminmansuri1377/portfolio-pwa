@@ -7,12 +7,15 @@ export default function Seo({ title, description, path }) {
   const t = useTranslations('Meta');
   const router = useRouter();
   const pageTitle = title ? `${title} · ${SITE.name}` : t('title');
-  const desc = description || t('description');
-
   let clean = path || router.asPath.split('#')[0].split('?')[0];
   if (clean === '/en') clean = '/';
   if (clean.startsWith('/en/')) clean = clean.slice(3);
   if (clean.length > 1 && clean.endsWith('/')) clean = clean.slice(0, -1);
+  // Homepage only: link the Persian and Latin names in human-readable metadata.
+  const homeDescription = router.locale === 'en'
+    ? 'Mohamad Amin Mansori (محمدامین منصوری) — frontend developer. Explore React, Next.js, TypeScript projects and interactive web experiences.'
+    : 'Mohamad Amin Mansori (محمدامین منصوری) — Frontend-Entwickler. Portfolio mit React, Next.js, TypeScript und interaktiven Web-Erlebnissen.';
+  const desc = description || (clean === '/' ? homeDescription : t('description'));
   const deUrl = SITE.url + (clean === '/' ? '/' : clean);
   const enUrl = SITE.url + '/en' + (clean === '/' ? '' : clean);
 

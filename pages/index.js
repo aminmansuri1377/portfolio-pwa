@@ -16,8 +16,11 @@ export default function Home() {
   const person = {
     '@context': 'https://schema.org',
     '@type': 'Person',
+    '@id': `${SITE.url}/#person`,
     name: SITE.name,
+    alternateName: SITE.alternateNames,
     url: SITE.url,
+    mainEntityOfPage: SITE.url + '/',
     jobTitle: 'Frontend Developer',
     email: `mailto:${SITE.email}`,
     sameAs: [SITE.github, SITE.linkedin],

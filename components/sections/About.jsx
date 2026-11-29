@@ -45,6 +45,7 @@ export default function About() {
         <div>
           <Reveal delay={0.1}>
             <div className="space-y-5 leading-relaxed text-muted">
+              <p lang="fa" dir="rtl" className="w-fit font-medium text-lime">محمدامین منصوری</p>
               <p>{t('p1')}</p>
               <p>{t('p2')}</p>
               <p className="text-white/90">{t('p3')}</p>
