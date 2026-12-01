@@ -103,11 +103,30 @@
   "Projects": {
     "kicker": "04 — Projekte",
     "title": "Ausgewählte Arbeiten.",
-    "subtitle": "Sechs Projekte, die zeigen, wie ich denke und baue. Dieser Bereich wächst kontinuierlich – neue Projekte folgen.",
+    "subtitle": "Sieben Projekte, die zeigen, wie ich denke und baue. Dieser Bereich wächst kontinuierlich – neue Projekte folgen.",
     "viewCase": "Case Study ansehen",
     "github": "Weitere Projekte auf GitHub",
     "types": { "client": "Auftragsprojekt", "own": "Eigenprojekt", "study": "UI-Studie" },
     "cases": {
+      "zahn-uni": {
+        "title": "Zahn Uni",
+        "tagline": "Eine gamifizierte Lernplattform für Zahnmedizin, die interaktives Lernen, wissenschaftliche Inhalte und eine vernetzte Community vereint.",
+        "role": "Full-Stack-Entwickler",
+        "overview": "Zahn Uni ist eine mobiloptimierte Lernplattform für Zahnmedizinstudierende und Zahnärzte. Sie vereint strukturierte Kurse, interaktive Prüfungsfragen, wissenschaftliche Literaturhinweise, individuelle Lernfortschritte und Community-Funktionen in einer modernen, deutschsprachigen Lernumgebung.",
+        "challenge": "Die zahnmedizinische Ausbildung umfasst komplexe Fachgebiete und umfangreiche Lernmaterialien. Die Herausforderung bestand darin, dieses Wissen in eine übersichtliche, zugängliche und motivierende digitale Lernumgebung zu übertragen und gleichzeitig Tausende von Lektionen, Fragen und Lernressourcen effizient zu verwalten.",
+        "solution": "Ich entwickelte eine Full-Stack-Plattform mit Next.js, TypeScript, Prisma und tRPC, Supabase PostgreSQL als Datenbank und Vercel für das Deployment. Die Anwendung kombiniert spielerisches Lernen mit einer datenbankgestützten Inhaltsverwaltung und einem umfassenden Administrationsbereich.",
+        "outcome": "Eine bereitgestellte, mobiloptimierte Lernplattform mit 14 zahnmedizinischen Fachgebieten, einer strukturierten Sammlung von 2.161 Lektionen und über 14.000 Fragen, interaktiven Lernfunktionen, individueller Fortschrittsverfolgung und einer skalierbaren Architektur zur Inhaltsverwaltung.",
+        "features": [
+          "14 zahnmedizinische Fachgebiete mit strukturierten Lernpfaden",
+          "2.161 Lektionen und 14.242 interaktive Fragen",
+          "Multiple-Choice-, Richtig/Falsch- und Buchstabenaufgaben",
+          "XP, Lernserien, Belohnungen und Bestenlisten",
+          "Lesezeichen, Textmarkierungen und Lernfortschrittsanzeige",
+          "Community-Feed, Profile, Kommentare und soziale Interaktionen",
+          "Wissenschaftliche Literaturhinweise und zentrale Inhaltsverwaltung",
+          "Umfangreiches Administrationsdashboard"
+        ]
+      },
       "shoplon": {
         "title": "Shoplon",
         "tagline": "Social-Commerce-Plattform, die Instagram-Shops in vollwertige Verkaufsplattformen verwandelt.",

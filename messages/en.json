@@ -136,7 +136,7 @@
   "Projects": {
     "kicker": "04 — Projects",
     "title": "Selected work.",
-    "subtitle": "Six projects that show how I think and build. This section keeps growing – new projects are on the way.",
+    "subtitle": "Seven projects that show how I think and build. This section keeps growing – new projects are on the way.",
     "viewCase": "View case study",
     "github": "More projects on GitHub",
     "types": {
@@ -145,6 +145,25 @@
       "study": "UI study"
     },
     "cases": {
+      "zahn-uni": {
+        "title": "Zahn Uni",
+        "tagline": "A gamified dental education platform combining interactive learning, academic content, and a connected student community.",
+        "role": "Full-Stack Developer",
+        "overview": "Zahn Uni is a mobile-first dental learning platform designed for dental students and professionals. It brings structured courses, interactive quizzes, academic references, progress tracking, and community features together in one engaging German-language experience.",
+        "challenge": "Dental education involves complex subjects and extensive study materials. The challenge was to transform this knowledge into a structured, accessible, and motivating digital learning experience while managing thousands of lessons, questions, and educational resources.",
+        "solution": "I developed a full-stack platform using Next.js, TypeScript, Prisma, and tRPC, with Supabase PostgreSQL for data storage and Vercel for deployment. The platform combines a gamified learning experience with a database-driven content system and a comprehensive administration dashboard.",
+        "outcome": "A deployed, mobile-first educational platform with 14 dental specialties, a structured library of 2,161 lessons and over 14,000 questions, interactive learning experiences, personalized progress tracking, and a scalable content management architecture.",
+        "features": [
+          "14 dental specialties and structured learning paths",
+          "2,161 lessons and 14,242 interactive questions",
+          "Multiple-choice, true/false, and letter-order exercises",
+          "XP, learning streaks, rewards, and leaderboards",
+          "Bookmarks, text highlights, and personal progress tracking",
+          "Community feed, profiles, comments, and social interactions",
+          "Academic references and centralized content management",
+          "Full-featured administration dashboard"
+        ]
+      },
       "shoplon": {
         "title": "Shoplon",
         "tagline": "A social-commerce platform that turns Instagram shops into full-featured storefronts.",
